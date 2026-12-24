@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAFrogger's icon: a road-and-river crossing seen from above, a lily pad waiting in a gap in the hedge, a log
+       drifting down the river and a car speeding along the road past the lane markings, in our own colours. The
+       source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is
+       the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <!-- hedge with a gap -->
+    <rect x="0" y="0" width="256" height="60" fill="#1e7a3a"/>
+    <path d="M0 52 Q16 40 32 52 Q48 40 64 52 Q80 40 96 52 L96 60 L0 60 Z M160 52 Q176 40 192 52 Q208 40 224 52 Q240 40 256 52 L256 60 L160 60 Z" fill="#2a9a4a"/>
+    <!-- river -->
+    <rect x="0" y="60" width="256" height="80" fill="#2a6ad8"/>
+    <rect x="96" y="26" width="64" height="34" fill="#2a6ad8"/>
+    <path d="M20 128 Q34 122 48 128 M196 76 Q210 70 224 76 M150 130 Q164 124 178 130" stroke="#8ac0ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- lily pad in the home -->
+    <path d="M128 40 m-24 0 a24 20 0 1 0 48 0 a24 20 0 0 0 -12 -17 L128 40 L116 23 a24 20 0 0 0 -12 17 Z" fill="#5ad85a" stroke="#1a5a2a" stroke-width="4" stroke-linejoin="round"/>
+    <!-- log -->
+    <rect x="36" y="86" width="150" height="34" rx="17" fill="#a0602a" stroke="#4a2a10" stroke-width="4"/>
+    <path d="M62 98 L120 98 M90 110 L160 110" stroke="#6a3a14" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="169" cy="103" rx="10" ry="13" fill="#e0a868" stroke="#4a2a10" stroke-width="4"/>
+    <!-- median -->
+    <rect x="0" y="140" width="256" height="20" fill="#8a5ac8"/>
+    <!-- road -->
+    <rect x="0" y="160" width="256" height="96" fill="#2a2a34"/>
+    <path d="M12 206 L44 206 M76 206 L108 206 M140 206 L172 206 M204 206 L236 206" stroke="#ffd84a" stroke-width="6" stroke-linecap="round"/>
+    <!-- car, heading left with speed lines -->
+    <g stroke="#3a0a0a" stroke-width="4" stroke-linejoin="round">
+      <rect x="64" y="168" width="84" height="32" rx="10" fill="#ff3a3a"/>
+      <rect x="84" y="174" width="30" height="20" rx="4" fill="#bfe8ff"/>
+    </g>
+    <path d="M162 176 L196 176 M168 192 L210 192" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#ff9a2a" stroke="#3a0a0a" stroke-width="4">
+      <rect x="128" y="214" width="96" height="30" rx="6"/>
+    </g>
+    <rect x="200" y="218" width="20" height="22" rx="3" fill="#bfe8ff"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#1a4a2a" stroke-opacity="0.7" stroke-width="5"/>
+</svg>
